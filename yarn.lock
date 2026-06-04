@@ -49527,9 +49527,9 @@ __metadata:
   linkType: hard
 
 "turbo-stream@npm:^2.0.0":
-  version: 2.1.0
-  resolution: "turbo-stream@npm:2.1.0"
-  checksum: 1fd5df6827cffb6f5eced82a8507d7f0e79084ace0d3c8aba354063d74eff13383dba3779434799b01540f97d82df2f195e8d8e5a48bab82d806eb53b16eaa9c
+  version: 2.4.1
+  resolution: "turbo-stream@npm:2.4.1"
+  checksum: e2c0aa1d4796af0089a1b8b46b3b4b5e95c118eb8168f25572bd7fe7bd70d118aaa64e8207b6fe3a90e6f88dcf84f5a2ccfd2d0d067c2032ea62d7edfc3b0d3c
   languageName: node
   linkType: hard
 

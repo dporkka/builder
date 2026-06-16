@@ -41,7 +41,7 @@
     "@types/query-string": "^5.0.1",
     "@types/ua-parser-js": "^0.7.32",
     "@types/virtual-dom": "^2.0.27",
-    "esbuild": "0.14.14",
+    "esbuild": "0.28.1",
     "esbuild-runner": "2.2.1",
     "glob": "^7.2.3",
     "glob-promise": "^4.2.2",

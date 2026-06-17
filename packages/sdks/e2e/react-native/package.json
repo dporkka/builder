@@ -43,7 +43,7 @@
     "react-native-web": "~0.19.10"
   },
   "devDependencies": {
-    "@babel/core": "^7.20.0",
+    "@babel/core": "^7.29.6",
     "@config-plugins/detox": "^8.0.0",
     "@jest/globals": "^29.7.0",
     "@types/node": "^20.14.9",

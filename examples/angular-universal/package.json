@@ -16,9 +16,9 @@
   },
   "private": true,
   "dependencies": {
-    "@angular/common": "^13.2.0",
-    "@angular/compiler": "^13.2.0",
-    "@angular/core": "^13.2.0",
+    "@angular/common": "^20.3.25",
+    "@angular/compiler": "^20.3.25",
+    "@angular/core": "^20.3.25",
     "@angular/forms": "^13.2.0",
     "@angular/platform-browser": "^13.2.0",
     "@angular/platform-browser-dynamic": "^13.2.0",
@@ -36,7 +36,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "^17.3.3",
-    "@angular/cli": "^13.2.0",
+    "@angular/cli": "^22.0.3",
     "@angular/compiler-cli": "^13.2.0",
     "@angular/language-service": "^13.2.0",
     "@nguniversal/builders": "^16.2.0",

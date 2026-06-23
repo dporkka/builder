@@ -24,7 +24,7 @@
     "test:ci": "jest --maxWorkers=2"
   },
   "devDependencies": {
-    "@babel/core": "^7.7.7",
+    "@babel/core": "^7.29.6",
     "@babel/helper-plugin-utils": "^7.0.0",
     "@babel/preset-env": "^7.7.7",
     "@builder.io/react": "^2.0.4",

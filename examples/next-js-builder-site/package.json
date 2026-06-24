@@ -15,7 +15,7 @@
     ]
   },
   "dependencies": {
-    "@babel/core": "7.12.10",
+    "@babel/core": "7.29.6",
     "@builder.io/react": "2.0.4",
     "@builder.io/sdk": "1.1.29",
     "@builder.io/widgets": "1.2.24",
